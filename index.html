@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LKPD - Lembar Kerja Peserta Didik</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 2cm;
+        }
+        
+        body {
+            font-family: 'Times New Roman', serif;
+            line-height: 1.6;
+            max-width: 21cm;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        
+        .page {
+            background: white;
+            padding: 2cm;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #2c3e50;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .header h1 {
+            margin: 5px 0;
+            font-size: 18pt;
+            color: #2c3e50;
+        }
+        
+        .header h2 {
+            margin: 5px 0;
+            font-size: 14pt;
+            color: #34495e;
+        }
+        
+        .info-box {
+            background: #ecf0f1;
+            padding: 15px;
+            border-left: 4px solid #3498db;
+            margin: 20px 0;
+        }
+        
+        .info-box p {
+            margin: 5px 0;
+        }
+        
+        .section {
+            margin: 25px 0;
+        }
+        
+        .section-title {
+            background: #3498db;
+            color: white;
+            padding: 10px 15px;
+            font-weight: bold;
+            font-size: 12pt;
+            margin-bottom: 15px;
+        }
+        
+        .subsection-title {
+            background: #ecf0f1;
+            padding: 8px 12px;
+            font-weight: bold;
+            margin: 15px 0 10px 0;
+            border-left: 4px solid #e74c3c;
+        }
+        
+        .instruction {
+            background: #fff9e6;
+            border: 1px solid #f39c12;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+        
+        .question-box {
+            border: 2px solid #95a5a6;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        
+        .answer-space {
+            border: 1px dashed #bdc3c7;
+            min-height: 100px;
+            padding: 10px;
+            margin: 10px 0;
+            background: #fafafa;
+        }
+        
+        .answer-space.large {
+            min-height: 150px;
+        }
+        
+        .answer-space.small {
+            min-height: 60px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        
+        th, td {
+            border: 1px solid #34495e;
+            padding: 10px;
+            text-align: left;
+        }
+        
+        th {
+            background: #34495e;
+            color: white;
+            font-weight: bold;
+        }
+        
+        .numbered-list {
+            counter-reset: item;
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .numbered-list li {
+            counter-increment: item;
+            margin-bottom: 15px;
+            padding-left: 30px;
+            position: relative;
+        }
+        
+        .numbered-list li::before {
+            content: counter(item) ".";
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+            color: #3498db;
+        }
+        
+        .identity-table {
+            margin: 20px 0;
+        }
+        
+        .identity-table td {
+            border: 1px solid #bdc3c7;
+            padding: 8px;
+        }
+        
+        .identity-table td:first-child {
+            width: 30%;
+            font-weight: bold;
+            background: #ecf0f1;
+        }
+        
+        @media print {
+            body {
+                background: white;
+            }
+            .page {
+                box-shadow: none;
+                page-break-after: always;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <div class="header">
+            <h1>LEMBAR KERJA PESERTA DIDIK (LKPD)</h1>
+            <h2>Model: Problem Based Learning + Discovery Learning</h2>
+        </div>
+        
+        <div class="info-box">
+            <table class="identity-table">
+                <tr>
+                    <td>Nama</td>
+                    <td>: ...................................................</td>
+                </tr>
+                <tr>
+                    <td>Kelas</td>
+                    <td>: ...................................................</td>
+                </tr>
+                <tr>
+                    <td>Nomor Absen</td>
+                    <td>: ...................................................</td>
+                </tr>
+                <tr>
+                    <td>Kelompok</td>
+                    <td>: ...................................................</td>
+                </tr>
+                <tr>
+                    <td>Tanggal</td>
+                    <td>: ...................................................</td>
+                </tr>
+            </table>
+        </div>
+        
+        <div class="section">
+            <div class="section-title">A. KOMPETENSI DASAR & TUJUAN PEMBELAJARAN</div>
+            
+            <div class="subsection-title">Kompetensi Dasar:</div>
+            <p style="margin-left: 20px;">Menjawab apersepsi dan menyimak tujuan pembelajaran</p>
+            
+            <div class="subsection-title">Tujuan Pembelajaran:</div>
+            <p style="margin-left: 20px;">Setelah mengikuti kegiatan pembelajaran ini, peserta didik diharapkan dapat menganalisis dan menyelesaikan masalah dengan menggunakan metode ilmiah melalui model pembelajaran berbasis masalah dan penemuan.</p>
+        </div>
+        
+        <div class="section">
+            <div class="section-title">B. PENDAHULUAN</div>
+            
+            <div class="instruction">
+                <strong>📌 Petunjuk:</strong> Jawablah pertanyaan apersepsi berikut dengan singkat dan jelas!
+            </div>
+            
+            <div class="question-box">
+                <p><strong>Pertanyaan 1:</strong></p>
+                <p>Berdasarkan penjelasan guru, tuliskan jawaban singkat dari pertanyaan apersepsi yang disampaikan!</p>
+                <div class="answer-space"></div>
+            </div>
+            
+            <div class="question-box">
+                <p><strong>Pertanyaan 2:</strong></p>
+                <p>Tuliskan tujuan pembelajaran yang telah disampaikan oleh guru!</p>
+                <div class="answer-space small"></div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="page">
+        <div class="section">
+            <div class="section-title">C. KEGIATAN INTI - SINTAKS PBL + DISCOVERY LEARNING</div>
+            
+            <div class="subsection-title">SINTAKS 1: STIMULATION (Stimulasi)</div>
+            
+            <div class="instruction">
+                <strong>📌 Kegiatan:</strong> Amati dengan seksama gambar/video yang ditayangkan oleh guru tentang area kerja berantakan dimana oli tumpah dan APD tidak tersimpan dengan baik.
+            </div>
+            
+            <div class="question-box">
+                <p><strong>Tugas 1: Pengamatan</strong></p>
+                <p>Tuliskan hal-hal yang Anda amati dari gambar/video tersebut terkait potensi bahaya di area kerja!</p>
+                <div class="answer-space large"></div>
+            </div>
+            
+            <div class="question-box">
+                <p><strong>Tugas 2: Identifikasi Masalah</strong></p>
+                <p>Catat potensi bahaya yang mungkin terjadi akibat kondisi area kerja seperti dalam gambar/video!</p>
+                <table style="margin-top: 10px;">
+                    <thead>
+                        <tr>
+                            <th style="width: 10%;">No</th>
+                            <th style="width: 45%;">Kondisi Berbahaya</th>
+                            <th style="width: 45%;">Potensi Bahaya</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="subsection-title">SINTAKS 2: PROBLEM STATEMENT (Identifikasi Masalah)</div>
+            
+            <div class="instruction">
+                <strong>📌 Rumusan Masalah:</strong> "Bagaimana 5R dapat mengatasi bahaya ini?"
+            </div>
+            
+            <div class="question-box">
+                <p><strong>Tugas 3: Merumuskan Masalah</strong></p>
+                <p>Berdasarkan pengamatan Anda, rumuskan masalah utama yang perlu dipecahkan terkait keselamatan kerja di area tersebut!</p>
+                <div class="answer-space"></div>
+            </div>
+            
+            <div class="question-box">
+                <p><strong>Tugas 4: Pertanyaan Penelitian</strong></p>
+                <p>Buatlah minimal 3 pertanyaan yang ingin Anda jawab terkait penerapan 5R untuk mengatasi masalah tersebut!</p>
+                <ol style="margin-left: 20px;">
+                    <li><div class="answer-space small"></div></li>
+                    <li><div class="answer-space small"></div></li>
+                    <li><div class="answer-space small"></div></li>
+                </ol>
+            </div>
+        </div>
+    </div>
+    
+    <div class="page">
+        <div class="section">
+            <div class="subsection-title">SINTAKS 3: DATA COLLECTION (Pengumpulan Data)</div>
+            
+            <div class="instruction">
+                <strong>📌 Kegiatan:</strong> Baca dan pelajari LKPD Studi Kasus, prosedur Kerja Aman, dan 5R yang telah dibagikan oleh guru.
+            </div>
+            
+            <div class="question-box">
+                <p><strong>Tugas 5: Ringkasan Materi 5R</strong></p>
+                <p>Lengkapi tabel berikut berdasarkan hasil membaca LKPD Studi Kasus dan materi 5R!</p>
+                <table style="margin-top: 10px;">
+                    <thead>
+                        <tr>
+                            <th style="width: 5%;">No</th>
+                            <th style="width: 25%;">Prinsip 5R</th>
+                            <th style="width: 35%;">Definisi/Pengertian</th>
+                            <th style="width: 35%;">Contoh Penerapan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Ringkas (Seiri)</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Rapi (Seiton)</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Resik (Seiso)</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Rawat (Seiketsu)</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Rajin (Shitsuke)</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="question-box">
+                <p><strong>Tugas 6: Prosedur Kerja Aman</strong></p>
+                <p>Tuliskan minimal 5 prosedur kerja aman yang Anda temukan dari sumber bacaan!</p>
+                <ol style="margin-left: 20px;">
+                    <li><div class="answer-space small"></div></li>
+                    <li><div class="answer-space small"></div></li>
+                    <li><div class="answer-space small"></div></li>
+                    <li><div class="answer-space small"></div></li>
+                    <li><div class="answer-space small"></div></li>
+                </ol>
+            </div>
+        </div>
+    </div>
+    
+    <div class="page">
+        <div class="section">
+            <div class="subsection-title">SINTAKS 4: VERIFICATION (Pembuktian/Verifikasi)</div>
+            
+            <div class="instruction">
+                <strong>📌 Kegiatan:</strong> Diskusikan hasil analisis Anda dalam kelompok dan validasi dengan prosedur kerja aman yang telah dipelajari.
+            </div>
+            
+            <div class="question-box">
+                <p><strong>Tugas 7: Analisis Kasus</strong></p>
+                <p>Berdasarkan studi kasus yang diberikan, analisis kondisi SEBELUM penerapan 5R:</p>
+                <div class="answer-space large"></div>
+                
+                <p style="margin-top: 15px;">Analisis kondisi SESUDAH penerapan 5R:</p>
+                <div class="answer-space large"></div>
+            </div>
+            
+            <div class="question-box">
+                <p><strong>Tugas 8: Verifikasi Solusi</strong></p>
+                <p>Diskusikan dalam kelompok dan tuliskan solusi penerapan 5R untuk mengatasi masalah pada gambar/video yang ditayangkan di awal!</p>
+                <table style="margin-top: 10px;">
+                    <thead>
+                        <tr>
+                            <th style="width: 5%;">No</th>
+                            <th style="width: 30%;">Masalah yang Diidentifikasi</th>
+                            <th style="width: 25%;">Prinsip 5R yang Diterapkan</th>
+                            <th style="width: 40%;">Solusi/Tindakan Konkret</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    
+    <div class="page">
+        <div class="section">
+            <div class="subsection-title">SINTAKS 5: PRESENTATION (Presentasi)</div>
+            
+            <div class="instruction">
+                <strong>📌 Kegiatan:</strong> Setiap kelompok akan mempresentasikan hasil analisis mereka selama 3-4 menit.
+            </div>
+            
+            <div class="question-box">
+                <p><strong>Tugas 9: Persiapan Presentasi</strong></p>
+                <p>Buatlah poin-poin utama yang akan dipresentasikan oleh kelompok Anda:</p>
+                
+                <p style="margin-top: 15px;"><strong>A. Masalah yang Diidentifikasi:</strong></p>
+                <div class="answer-space"></div>
+                
+                <p style="margin-top: 15px;"><strong>B. Analisis Penerapan 5R:</strong></p>
+                <div class="answer-space"></div>
+                
+                <p style="margin-top: 15px;"><strong>C. Solusi yang Diusulkan:</strong></p>
+                <div class="answer-space"></div>
+                
+                <p style="margin-top: 15px;"><strong>D. Kesimpulan:</strong></p>
+                <div class="answer-space small"></div>
+            </div>
+            
+            <div class="question-box">
+                <p><strong>Tugas 10: Evaluasi Presentasi Kelompok Lain</strong></p>
+                <p>Berikan tanggapan/pertanyaan terhadap presentasi kelompok lain:</p>
+                <table style="margin-top: 10px;">
+                    <thead>
+                        <tr>
+                            <th style="width: 20%;">Kelompok</th>
+                            <th style="width: 80%;">Tanggapan/Pertanyaan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    
+    <div class="page">
+        <div class="section">
+            <div class="section-title">D. PENUTUP</div>
+            
+            <div class="instruction">
+                <strong>📌 Kegiatan:</strong> Simpulkan materi pembelajaran hari ini dan catat tugas yang diberikan.
+            </div>
+            
+            <div class="question-box">
+                <p><strong>Tugas 11: Kesimpulan Pembelajaran</strong></p>
+                <p>Tuliskan kesimpulan yang Anda peroleh dari pembelajaran hari ini tentang penerapan 5R untuk keselamatan kerja!</p>
+                <div class="answer-space large"></div>
+            </div>
+            
+            <div class="question-box">
+                <p><strong>Tugas 12: Motivasi & Penugasan</strong></p>
+                <p><strong>A. Motivasi SOP & 5R:</strong></p>
+                <p style="margin-left: 20px;">Tuliskan pentingnya SOP dan 5R untuk dunia kerja berdasarkan penjelasan guru:</p>
+                <div class="answer-space"></div>
+                
+                <p style="margin-top: 15px;"><strong>B. Tugas Rumah:</strong></p>
+                <p style="margin-left: 20px;">Catat tugas yang harus dikerjakan di rumah:</p>
+                <div class="answer-space small"></div>
+            </div>
+            
+            <div class="question-box">
+                <p><strong>Tugas 13: Dokumentasi Penerapan 5R</strong></p>
+                <p>Buatlah foto/video rumah Anda (ruang belajar/kamar tidur) sudah menerapkan prinsip 5R atau belum. Jelaskan hasil pengamatan Anda!</p>
+                
+                <p style="margin-top: 15px;"><strong>Lokasi yang Didokumentasikan:</strong></p>
+                <div class="answer-space small"></div>
+                
+                <p style="margin-top: 15px;"><strong>Analisis Penerapan 5R di Lokasi Tersebut:</strong></p>
+                <table style="margin-top: 10px;">
+                    <thead>
+                        <tr>
+                            <th style="width: 30%;">Prinsip 5R</th>
+                            <th style="width: 35%;">Sudah Diterapkan?</th>
+                            <th style="width: 35%;">Catatan/Saran Perbaikan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Ringkas</td>
+                            <td>☐ Ya  ☐ Tidak</td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>Rapi</td>
+                            <td>☐ Ya  ☐ Tidak</td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>Resik</td>
+                            <td>☐ Ya  ☐ Tidak</td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>Rawat</td>
+                            <td>☐ Ya  ☐ Tidak</td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>Rajin</td>
+                            <td>☐ Ya  ☐ Tidak</td>
+                            <td></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        
+        <div class="section" style="margin-top: 40px;">
+            <div class="info-box" style="background: #e8f5e9; border-left-color: #4caf50;">
+                <p style="text-align: center;"><strong>✅ Selamat! Anda telah menyelesaikan LKPD ini.</strong></p>
+                <p style="text-align: center;">Jangan lupa untuk mengumpulkan LKPD ini kepada guru Anda!</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
